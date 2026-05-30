@@ -1,0 +1,26 @@
+Matthew Pelukas Fall 2024 CS 3411
+Program 3-Compression 
+Place your compression ratios/comments here.
+File Sizes Original:
+    czy : 18,192 bytes
+    czy.c : 2,310 bytes
+Compressed Files:
+    GZIP:
+        czy: 3,607 bytes   
+        czy.c : 1,122 bytes
+    My Compression Algorithm:
+        czy: 11,218 bytes
+        czy.c: 2,150 bytes
+
+Compression Ratios: original size to compressed
+    GZIP:
+        czy: ~5.04:1
+        czy.c: ~2.06:1
+    My Compression Algorithm: 
+        czy: ~1.62:1
+        czy.c: ~1.07:1
+
+My compression algorithm does not seem to compress that much when it comes to
+smaller files, however when the files get larger like in the case of the full
+czy program it appears to be much better at compressing. It still gets nowhere
+close to the compression ratios of GZIP however.

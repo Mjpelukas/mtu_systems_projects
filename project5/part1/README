@@ -1,0 +1,38 @@
+Everything should work according to specifications\
+
+My remote functinos are
+rp_open
+rp_close
+rp_read
+rp_write
+rp_seek
+
+My server only accepts pathnames up to size 256
+
+I followed the example of rp_open in rpc.pdf and as a result all of the
+parameter types for the rp functions that are special such as size_t, mode_t, 
+or off_t are instead int, so I may be incompatible with implementations
+that used those instead.
+
+My connections do close on the server end if there is an error reading
+the opcode from the socket.
+
+In client.c can ctrl+f and replace all instances of //$$$ in with nothing in
+order for the client code to exit on an error in the remote process call.
+
+My rp_open needs 3 arguements, it does not support only 2 args.
+
+For Testing:
+I ran the tests using multiple different putty instances
+I ran the rclient1 and rclient2 successfully by remotely connecting to 
+the department server.
+As for testing multiple clients, I achieved this by adding a sleep in my
+clients so that they would stay connected long enough to try to have multiple
+connect at once (these sleeps have been removed)
+I did testing with different invalid arguements to see if it was correctly
+caught by my error detection
+
+I also ran through the process detailed in rpc.pdf 
+so all of the steps there were tested, although the testing
+prints and much of the relevant code for that was removed and 
+refactored for the final submission. 

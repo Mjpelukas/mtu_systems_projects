@@ -1,0 +1,2 @@
+Did not test for many things with a broken ctar file, such as a missing next pointer.
+My program cannot deal with the case of someone deleting something and then readding it, then deleting it again.
